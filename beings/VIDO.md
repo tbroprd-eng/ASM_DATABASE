@@ -15,6 +15,9 @@ Status: Demanifested(Could remanifest)
 
 Coming from the disturbance from the Great Blooming, VIDO is a one true omnipotent eldritch being, who can see all in darkness, and is known to be the origin of evil and the cause of the great [[heavenly war]], causing trillions of deaths from small lifeforms to Gods and universes. 
 
+### Transcendence
+When VIDO inhabits [[BRG]]'s body, he was able to transcend beyond the plane of reality and existence that he used the entirety of dimensions as a way to contain a small part of his power 
+
 
 ### abilities 
 VIDO is seen to be able to manipulate concepts, reality, narrative, and even most metaphysical concepts. Along with being resistant or even immune to attacks associated with the abilities said, with its effectiveness depending on the light on where the attack takes place. Although VIDO's manipulation weakens from how bright it is, it does not mean you're in the clear of his attacks. If someone were to live in the sun or a pulsar, he and everything around it would still be erased; this is because VIDO's abilities are heavily multiplied by all of reality that includes hate, malice, evil, wicked, and anything similar, with almost virtually no way to stop this because hate and evil exist in all of existence, no matter if for survival, motivation, revenge, ill intent, or just the act of hatred in any form. So VIDO's main source of power cannot be erased.

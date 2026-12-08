@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "beings/ETERON.md",
+                "file": "beings/VIDO.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ETERON"
+              "title": "VIDO"
             }
           },
           {
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "beings/ETERON.md",
+                "file": "beings/VIDO.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -217,6 +217,7 @@
   },
   "active": "a6fe9a2edf9c58fc",
   "lastOpenFiles": [
+    "beings/ETERON.md",
     "beings/VIDO.md",
     "beings/The Peers.md",
     "misc/Documents/THE RESSURECTION.md",
@@ -234,7 +235,6 @@
     "beings/handaranian.md",
     "beings/Avastor.md",
     "beings/HALLOWGEN.md",
-    "beings/ETERON.md",
     "beings/Xatrix.md",
     "beings/Untitled.md",
     "beings/False Angels.md",
