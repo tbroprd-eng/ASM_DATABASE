@@ -25,7 +25,7 @@ VIDO is seen to be able to manipulate concepts, reality, narrative, and even mos
 There is also another ability VIDO has, influence. He is able to influence anything that can communicate, such as technology, language, voice box and other sorts of objects. Neither less, VIDO can influence and manipulate people regardless of range and light; the cause of this is still unknown.
 
 #### Concept erasure
-VIDO possesses the ability to erase concepts from any range across all universes and timelines, including dimensions. If a case were to ham
+VIDO possesses the ability to erase concepts from any range across all universes and timelines, including dimensions. If a case were to happen again caused from another force of mass destruction, deploy Division HTY XRXN, FRLCY and CRHC
 
 
 ### Personality
