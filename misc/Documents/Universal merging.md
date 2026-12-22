@@ -2,5 +2,3 @@ Not to be confused with timeline merging seen in [[Time]], this is a rare occurr
 
 As the universe touches the second one, their outside borders collide and send out an explosion that stretches out across both universes that have infinite space. But since most of these universes have almost identical placement for celestials and stars, they both crash into each other, usually creating a new planet or star.
 
-### Preventive measures
-If this scenario occurs into multiple universes
