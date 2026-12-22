@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "beings/VIDO.md",
+                "file": "misc/Documents/Universal merging.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "VIDO"
+              "title": "Universal merging"
             }
           },
           {
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "beings/VIDO.md",
+                "file": "misc/Documents/Universal merging.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -217,8 +217,9 @@
   },
   "active": "a6fe9a2edf9c58fc",
   "lastOpenFiles": [
-    "misc/Objects/IO.md",
     "beings/VIDO.md",
+    "misc/Documents/Universal merging.md",
+    "misc/Objects/IO.md",
     "beings/ETERON.md",
     "beings/The Peers.md",
     "misc/Documents/THE RESSURECTION.md",
@@ -242,7 +243,6 @@
     "beings/GLITCHER.md",
     "beings/Funterna.md",
     "beings/Ferlucy.md",
-    "beings/Cracho.md",
     "misc/Documents/Untitled document (1)-1.png",
     "Untitled.canvas",
     "Screenshot 2026-06-24 182351.jpg",
